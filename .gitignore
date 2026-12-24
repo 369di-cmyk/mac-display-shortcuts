@@ -1,0 +1,18 @@
+# Build outputs & bytecode
+build/
+display_mode_helper
+__pycache__/
+*.py[cod]
+*.o
+*.dSYM/
+
+# Runtime & local user hardware state (never commit personal serials/UUIDs)
+profile.json
+disabled_state.json
+disabled_ids
+display_shortcuts.lock
+display_shortcuts.log
+*.log
+
+# macOS
+.DS_Store
